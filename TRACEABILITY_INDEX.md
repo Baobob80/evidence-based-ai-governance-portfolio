@@ -24,7 +24,7 @@ Governance can be observed, reviewed and validated through runtime evidence.
 
 ## Repository
 
-https://github.com/Baobob80/controlled-email-intake-engine
+(https://github.com/Baobob80/controlled-email-intake-engine-public)
 
 ## Tier 1 Evidence
 
